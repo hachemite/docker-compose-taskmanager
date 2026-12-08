@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des taches</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Gestion des taches</h1>
+
+        <!-- Formulaire d'ajout d'une tache -->
+        <form id="task-form" class="task-form">
+            <input type="text" id="title" name="title" placeholder="Nouvelle tache..." required>
+            <input type="text" id="description" name="description" placeholder="Description (optionnel)">
+            <button type="submit">Ajouter</button>
+        </form>
+
+        <!-- Statut de l'API -->
+        <p id="api-status" class="api-status">Chargement...</p>
+
+        <!-- Liste des taches -->
+        <ul id="task-list" class="task-list"></ul>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

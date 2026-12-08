@@ -1,0 +1,83 @@
+/* Style simple et propre pour la gestion des taches */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f0f2f5;
+    color: #333;
+}
+
+.container {
+    max-width: 640px;
+    margin: 40px auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h1 { margin-bottom: 20px; font-size: 1.6rem; color: #2c3e50; }
+
+.task-form { display: flex; gap: 8px; margin-bottom: 12px; }
+
+.task-form input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.task-form button {
+    padding: 10px 18px;
+    background: #2e86de;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.task-form button:hover { background: #1b4f7a; }
+
+.api-status { font-size: 0.85rem; color: #888; margin-bottom: 16px; }
+
+.task-list { list-style: none; }
+
+.task-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.task-list li.done .task-title {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.task-title { flex: 1; }
+.task-desc { flex: 1; font-size: 0.85rem; color: #777; }
+
+.task-list input[type="checkbox"] { cursor: pointer; }
+
+.task-list input.edit-field {
+    padding: 4px 6px;
+    border: 1px solid #2e86de;
+    border-radius: 3px;
+    font-size: 0.95rem;
+}
+
+.task-list button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
+
+.btn-save { background: #27ae60; color: #fff; }
+.btn-cancel { background: #95a5a6; color: #fff; }
+.btn-edit { background: #f39c12; color: #fff; }
+.btn-delete { background: #e74c3c; color: #fff; }
+
+.task-list button:hover { opacity: 0.85; }

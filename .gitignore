@@ -1,0 +1,30 @@
+# Fichiers d'environnement et secrets
+.env
+.env.*
+*.local.md
+SECRETS*
+secrets/
+*.pem
+*.key
+id_rsa*
+credentials*
+*.token
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Logs et systeme
+*.log
+.DS_Store
+
+# Editeurs / IDE
+.vscode/
+.idea/
+
+# Donnees et artefacts Docker
+mysql-data/
+node_modules/
+*.tar
